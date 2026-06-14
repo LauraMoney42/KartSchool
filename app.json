@@ -3,11 +3,13 @@
     "name": "KartSchool",
     "slug": "KartSchool",
     "version": "1.0.0",
-    "orientation": "portrait",
+    "orientation": "landscape",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "us.kindcode.kartschool",
+      "appleTeamId": "G6U69FC9H3"
     },
     "android": {
       "adaptiveIcon": {
